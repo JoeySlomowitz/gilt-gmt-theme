@@ -1,0 +1,43 @@
+{
+  "name": "gilt-gmt-theme",
+  "displayName": "Gilt GMT",
+  "description": "A dark theme of dial black, burgundy and warm gilt, inspired by vintage burgundy-and-black GMT watch bezels.",
+  "version": "1.0.1",
+  "publisher": "joeyslomowitz",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#080809",
+    "theme": "dark"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "theme",
+    "burgundy",
+    "gold",
+    "watch"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JoeySlomowitz/gilt-gmt-theme"
+  },
+  "homepage": "https://github.com/JoeySlomowitz/gilt-gmt-theme#readme",
+  "bugs": {
+    "url": "https://github.com/JoeySlomowitz/gilt-gmt-theme/issues"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Gilt GMT",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gilt-gmt-color-theme.json"
+      }
+    ]
+  }
+}
